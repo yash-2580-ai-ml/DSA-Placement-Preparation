@@ -1,5 +1,6 @@
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
+        #optmised solution
         prevMap = {}
 
         for i,n in enumerate(nums):
@@ -11,7 +12,7 @@ class Solution:
         
         return
 
-
+        # Brute-Force solution
         # n = len(nums)
 
         # if n < 2:
